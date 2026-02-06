@@ -1,0 +1,21 @@
+Step-by-Step Testing Flow
+
+Open:
+https://inventory-frontend.vercel.app/weather
+
+Enter:
+Mumbai (or any city)
+
+Click Fetch Weather
+
+Verify:
+
+Temperature displays
+
+Humidity displays
+
+Sky condition displays
+
+Data comes live via backend → third-party API
+
+Confirm backend logs reflect external API call (in local/dev)
